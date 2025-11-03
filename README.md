@@ -39,4 +39,4 @@ Este protótipo demonstra apenas a funcionalidade base. As melhorias futuras inc
 3.  Tratamento de exceções e persistência de dados mais robusta.
 
 ---
-*Desenvolvido por: [Rosa Maria de Oliveira Neve ] - [Universidade de Santo Amaro SP - Polo de Registro SP ,2025]*
+*Desenvolvido por: [Rosa Maria de Oliveira Neves ] - [Universidade de Santo Amaro SP - Polo de Registro SP ,2025]*
