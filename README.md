@@ -28,7 +28,7 @@ Ambiente: Linha de Comando (CLI)
 4.  Execute o comando:
     ```bash
     python medialert.py
-    ```
+    
 
   Próximos Passos (Desenvolvimento Futuro)
 
@@ -38,5 +38,5 @@ Este protótipo demonstra apenas a funcionalidade base. As melhorias futuras inc
 2.  Implementação de alertas sonoros e visuais avançados.
 3.  Tratamento de exceções e persistência de dados mais robusta.
 
----
-*Desenvolvido por: [Rosa Maria de Oliveira Neves ] - [Universidade de Santo Amaro SP - Polo de Registro SP ,2025]*
+
+Desenvolvido por: Rosa Maria de Oliveira Neves  - Universidade de Santo Amaro SP - Polo de Registro SP ,2025
