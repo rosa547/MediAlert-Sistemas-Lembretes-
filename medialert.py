@@ -1,3 +1,11 @@
+"""
+MediAlert - Sistema de Lembretes de Medicamentos
+Autora: Rosa Maria de Oliveira Neves
+Projeto Integrador - Laboratório de Programação (EAD)
+Ano: 2025
+Licença: MIT
+"""
+
 from datetime import datetime
 import time
 import os
@@ -151,4 +159,5 @@ if __name__ == "__main__":
         "observacoes": "Tomar com água"
     })
     
+
     menu_principal()
