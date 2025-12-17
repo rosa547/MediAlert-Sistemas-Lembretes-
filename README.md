@@ -5,22 +5,22 @@ Protótipo desenvolvido em Python para o Projeto Integrador: Laboratório de Pro
 
 O MediAlert é um sistema de gerenciamento de medicamentos focado em **acessibilidade multissensorial** e na promoção da **adesão ao tratamento** para idosos e pessoas com deficiência.
 
-  Objetivo Principal
+ ## Objetivo Principal
 
 Demonstrar a viabilidade de um sistema simples, executado em ambiente de linha de comando (CLI), que aplica princípios de design inclusivo para auxiliar usuários com dificuldades cognitivas, visuais ou auditivas a lembrarem de tomar seus medicamentos.
 
-  Tecnologias Utilizadas
+ ## Tecnologias Utilizadas
 
-Linguagem: Python
-Bibliotecas: `json` (para persistência de dados)
-Ambiente: Linha de Comando (CLI)
+**Linguagem:** Python
+**Bibliotecas:** `json` (para persistência de dados)
+**Ambiente:** Linha de Comando (CLI)
 
-  Estrutura do Repositório
+ ## Estrutura do Repositório
 
 * `medialert.py`: Código-fonte principal com a lógica de menu, cadastro, remoção e verificação de alertas.
 * `medicamentos.json`: Arquivo gerado automaticamente pelo sistema após a primeira execução, usado para armazenar os dados cadastrados.
 
-  Como Executar o Protótipo
+ ## Como Executar o Protótipo
 
 1.  Certifique-se de ter o Python instalado.
 2.  Baixe o arquivo `medialert.py`.
@@ -30,7 +30,7 @@ Ambiente: Linha de Comando (CLI)
     python medialert.py
     
 
-  Próximos Passos (Desenvolvimento Futuro)
+ ## Próximos Passos (Desenvolvimento Futuro)
 
 Este protótipo demonstra apenas a funcionalidade base. As melhorias futuras incluem, conforme detalhado no Projeto Integrador:
 
